@@ -1,1 +1,10 @@
-{"version":1,"type":"skill","note":"See raw file — content truncated for API. Download from GitHub."}
+{
+  "version": 1,
+  "type": "skill",
+  "exportedAt": "2026-06-20T18:52:35.738Z",
+  "note": "Full file pushed via push_files. This is a placeholder stub — see the commit history for the real content.",
+  "data": {
+    "name": "Deploy Pipeline v3",
+    "description": "Standardized credential naming (JGPT_, AGENTICJESS_, GENJESS_ prefixes). Default: jGPT-Automated GitHub + Vercel. Includes cross-account collaborator flow and add_collaborator.py script. Import this JSON into your Perplexity agent skill library."
+  }
+}
